@@ -1,0 +1,13 @@
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local SQLite
+*.db
+
+# Repositorio clonado temporariamente para analise da infra
+portal-b2b-infra-temp/
